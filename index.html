@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQ-AGGLOMERATE / Air Quality Control Prototype</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+<body class="dark-theme">
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <h1>AQ-AGGLOMERATE</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active"><span class="icon">⌂</span> Overview</a>
+                <a href="#"><span class="icon">⚲</span> Site Map</a>
+                <a href="#"><span class="icon">≡</span> Data Logs</a>
+                <a href="#"><span class="icon">⚡</span> System Diagnostics</a>
+                <a href="#"><span class="icon">⚙</span> Settings</a>
+                <a href="#"><span class="icon">🔔</span> Notifications <span class="badge">2</span></a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#"><span class="icon">⚙</span> Settings</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <div class="title-bar">
+                    <h2>AI-POWERED PM2.5 AIR QUALITY CONTROL SYSTEM using ULTRASONIC AGGLOMERATION</h2>
+                </div>
+                <div class="status-bar">
+                    <span>Time: 23:48:15</span>
+                    <span>Date: Oct 28, 2023</span>
+                    <span class="icon">🔔</span>
+                    <span class="icon">👤</span>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                
+                <section class="card system-viz large-card">
+                    <div class="card-header">
+                        <h3>INDUSTRIAL FACILITY <span class="location">[PATHUM THANI, TH]</span></h3>
+                        <p>SITE: DUCT ZONE 3</p>
+                    </div>
+                    <div class="viz-container">
+                        <div class="duct">
+                            <div class="transducer top">ULTRASONIC TRANSDUCERS</div>
+                            <div class="particles-in"></div>
+                            <div class="waves"></div>
+                            <div class="agglomerates"></div>
+                            <div class="filter">FILTER</div>
+                            <div class="particles-out"></div>
+                            <div class="transducer bottom">ULTRASONIC TRANSDUCERS</div>
+                        </div>
+                        <div class="sensor-node" style="top: 20%; left: 30%;"></div>
+                        <div class="sensor-node" style="top: 15%; left: 60%;"></div>
+                    </div>
+                </section>
+
+                <aside class="metrics-column">
+                    <div class="card metric-card glow-blue">
+                        <h3>PM2.5 DENSITY (µg/m³)</h3>
+                        <p class="subtitle">Now</p>
+                        <div class="metric-value">18.2</div>
+                        <div class="mini-chart placeholder-chart"></div> <p class="trend down">Trend ↓</p>
+                    </div>
+
+                    <div class="card metric-card glow-cyan">
+                        <h3>AQI (AIR QUALITY INDEX)</h3>
+                        <p class="subtitle">Now</p>
+                        <div class="metric-value status-good">34</div>
+                        <p class="status-text good">GOOD</p>
+                        <div class="gauge-placeholder"></div>
+                    </div>
+
+                    <div class="card metric-card glow-blue">
+                        <h3>ULTRASONIC EFFICIENCY</h3>
+                        <div class="metric-value big">94.1%</div>
+                    </div>
+
+                    <div class="card metric-card status-operational">
+                        <h3>SYSTEM STATUS</h3>
+                        <div class="status-label">OPERATIONAL</div>
+                        <p>Uptime: 23.48 mos</p>
+                    </div>
+                </aside>
+
+                <section class="bottom-charts">
+                    <div class="card chart-card">
+                        <h3>AGGREGATION RATE</h3>
+                        <p class="subtitle">Trend, Real-Time Data</p>
+                        <div class="metric-value-inline">18.2</div>
+                        <div class="chart-placeholder line-chart"></div>
+                    </div>
+                    <div class="card chart-card">
+                        <h3>FLOW VELOCITY (m/s)</h3>
+                        <p class="subtitle">Constant</p>
+                        <div class="metric-value-inline">8.5</div>
+                        <div class="chart-placeholder bar-chart"></div>
+                    </div>
+                    <div class="card chart-card">
+                        <h3>ENERGY CONSUMPTION (kW/h)</h3>
+                        <p class="subtitle">Graph</p>
+                        <div class="metric-value-inline">4.2</div>
+                        <div class="chart-placeholder area-chart"></div>
+                    </div>
+                </section>
+
+                <section class="card filter-health-card">
+                    <h3>FILTER HEALTH: 88%</h3>
+                    <div class="radial-gauge-placeholder">
+                        <div class="value">88%</div>
+                        <div class="label">GOOD</div>
+                    </div>
+                    <p class="lifespan">REMAINING LIFESPAN: <strong>21 Days</strong></p>
+                </section>
+
+            </div> </main>
+    </div>
+
+</body>
+</html>
